@@ -1,3 +1,3 @@
 Welcome to the WebAppFramework wiki!
 
-[Start](https://github.com/hemanthsridhar/WebAppFramework/wiki/How-to-use-WebAppFramework)
+[Let's get started](https://github.com/hemanthsridhar/WebAppFramework/wiki/How-to-use-WebAppFramework)
