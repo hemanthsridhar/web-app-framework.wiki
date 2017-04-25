@@ -13,15 +13,15 @@ Mandatory : Use Selenium grid
 
 
 ```<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">```\
-```<suite name="Google Test">```\
-```<test name="Regression Testing">```\
-    ```<parameter name="Product Name" value="Google"></parameter>```\
-    ```<parameter name="Application URL" value="http://www.google.com/"></parameter>```\
-    ```<parameter name="Platform" value="ANY"></parameter>```\
+```   <suite name="Google Test">```\
+```    <test name="Regression Testing">```\
+    ```    <parameter name="Product Name" value="Google"></parameter>```\
+    ```    <parameter name="Application URL" value="http://www.google.com/"></parameter>```\
+    ```    <parameter name="Platform" value="ANY"></parameter>```\
  	```<parameter name="browser" value="chrome"></parameter>```\
   	```<parameter name="Remote Url" value="http://localhost:4444/wd/hub"></parameter>```\
-    ```<classes>```\
-        ```<class name="org.google.modules.SearchModuleTest" ></class>```\
-    ```</classes>```\
-```</test>```\
-```</suite>```
+    ```    <classes>```\
+        ```    <class name="org.google.modules.SearchModuleTest" ></class>```\
+    ```    </classes>```\
+```    </test>```\
+```   </suite>```
