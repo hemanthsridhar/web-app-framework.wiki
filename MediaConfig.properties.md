@@ -5,4 +5,4 @@ Navigate to MediaConfig.properties and provide the necessary values like below.
 `fullScreenshotEnable=true`\
 `screenshotFolderName=FullScreenshots-Temp/`
 
-Next topic : [Video-Enabling](https://github.com/hemanthsridhar/WebAppFramework/wiki/Video-Recording)
+Next topic : [Enabling Video Recording](https://github.com/hemanthsridhar/WebAppFramework/wiki/Video-Recording)
