@@ -120,3 +120,5 @@ By using the below technique we can achieve cross browser testing and cross plat
 ### <em>Guidelines</em>
 * Ensure that the browser is set up in the node properly. (java -D key=value pair)
 * Always give the hub url as the value for the Remote URL parameter to give control to the Hub completely.
+
+Next topic : [MediaConfig.properties](https://github.com/hemanthsridhar/WebAppFramework/wiki/MediaConfig.properties)
