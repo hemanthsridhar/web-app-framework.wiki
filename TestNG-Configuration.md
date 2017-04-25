@@ -25,3 +25,6 @@ Mandatory : Use Selenium grid
     ```    </classes>```\
 ```    </test>```\
 ```   </suite>```
+
+Ensure that while you are setting up the node, java -Dwebdriver.chrome.driver=path till the chromedriver.exe is provided.
+Above applies for geckodriver, safari, edge, IE
