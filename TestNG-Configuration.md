@@ -26,7 +26,7 @@
 
 Ensure that while you are setting up the node, `java -Dwebdriver.chrome.driver=path till the chromedriver executable`
 is provided.
-**Above applies for geckodriver, safari, edge, IE**
+**This applies for geckodriver, safari, edge, IE**
 
 ### <em>Running TestNG tests in parallel</em>
 
