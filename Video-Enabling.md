@@ -3,7 +3,7 @@ In order to setup video recording in nodes,
 1. Download selenium server standalone jar
 1. Download selenium video node jar
 
-**Node configuration**
+<em>**Node configuration**</em>
 
 Windows
 
@@ -13,7 +13,7 @@ Linux
 
 `java -cp selenium-video-node-2.3.jar:selenium-server-standalone-3.3.1.jar org.openqa.grid.selenium.GridLauncherV3 -servlets com.aimmac23.node.servlet.VideoRecordingControlServlet -proxy com.aimmac23.hub.proxy.VideoProxy -role node -hub http://blabla:4444/grid/register -port portNumber`
 
-**Hub Configuration**
+<em>**Hub Configuration**</em>
 
 Windows
 
