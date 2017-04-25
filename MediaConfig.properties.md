@@ -4,3 +4,5 @@ Navigate to MediaConfig.properties and provide the necessary values like below.
 
 `fullScreenshotEnable=true`\
 `screenshotFolderName=FullScreenshots-Temp/`
+
+Next topic : [Video-Enabling](https://github.com/hemanthsridhar/WebAppFramework/wiki/Video-Enabling)
