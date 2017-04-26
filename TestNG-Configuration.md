@@ -11,18 +11,18 @@
 * In order to run in edge, add value Microsoft Edge for browser parameter for the xml below
 * In order to run in IE, add value internet explorer for browser parameter for the xml below
 
-  ` <suite name="Google Test">`
-     `<test name="Regression Testing">`
-           `<parameter name="Product Name" value="Google"></parameter>`
-           `<parameter name="Application URL" value="http://www.google.com/"></parameter>`
-           `<parameter name="Platform" value="ANY"></parameter>`
- 	   `<parameter name="browser" value="chrome"></parameter>`
-  	   `<parameter name="Remote Url" value="http://localhost:4444/wd/hub"></parameter>`
-            `<classes>`
-               `<class name="org.google.modules.SearchModuleTest" ></class>`
-            `</classes>`
-     `</test>`
-   `</suite>`
+    <suite name="Google Test">
+        <test name="Regression Testing">
+            <parameter name="Product Name" value="Google"></parameter>
+            <parameter name="Application URL" value="http://www.google.com/"></parameter>
+            <parameter name="Platform" value="ANY"></parameter>
+ 	    <parameter name="browser" value="chrome"></parameter>`
+  	    <parameter name="Remote Url" value="http://localhost:4444/wd/hub"></parameter>
+             <classes>
+                <class name="org.google.modules.SearchModuleTest" ></class>
+             </classes>
+        </test>
+    </suite>
 
 Ensure that while you are setting up the node, `java -Dwebdriver.chrome.driver=path till the chromedriver executable`
 is provided.
